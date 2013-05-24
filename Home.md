@@ -1,3 +1,4 @@
+
 # Introduction
 
 Shiro is a declarative, dataflow language designed to express parametric system and to represent alternatives in a parametric system.
