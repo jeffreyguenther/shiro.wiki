@@ -11,3 +11,5 @@ Shiro's interpreter requires three passes:
 3. Generate parametric graph
 
 ## Graph Evaluation
+
+Once the graph of ports is created, it is evaluated. The graph is topologically sorted to create a list of nodes. Then each port in the list is evaluated.
