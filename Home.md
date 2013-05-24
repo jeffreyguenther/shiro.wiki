@@ -2,8 +2,8 @@ Shiro is a declarative, dataflow language designed to express parametric system 
 
 # Language Syntax
 
-# Interpreter Architecture
-
+# Architecture
+## Interpreter
 Shiro's interpreter requires three passes:
 
 1. Parse / lex the code
