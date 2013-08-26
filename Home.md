@@ -14,9 +14,9 @@ Example:
 * Nested nodes
 
 # Architecture
-Symbol is an interface for marking marking symbol objects
-Scope is an interface to handle all things path resolution
-Container is an interface to handle nesting and activation of symbols 
+* Symbol is an interface for marking marking symbol objects
+* Scope is an interface to handle all things path resolution
+* Container is an interface to handle nesting and activation of symbols 
 
 ### Helpful Reminders
 * The dependency graph is used only to determine evaluation order. Path resolution is used to determine the values of expressions and ports.
