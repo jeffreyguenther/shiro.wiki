@@ -14,6 +14,9 @@ Example:
 * Nested nodes
 
 # Architecture
+### Helpful Reminders
+* The dependency graph is used only to determine evaluation order. Path resolution is used to determine the values of expressions and ports.
+
 ## Interpreter
 Shiro's interpreter requires three passes:
 
