@@ -1,6 +1,14 @@
 Shiro is a declarative, dataflow language designed to express parametric system and to represent alternatives in a parametric system.
 
 # Language Syntax
+Port declaration:
+    port <portName> <multifunction>
+Example:
+    port x Value()
+ 
+## Language Features
+* Multiple update ports per node
+* Nested nodes
 
 # Architecture
 ## Interpreter
