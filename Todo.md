@@ -1,14 +1,4 @@
 # A JuNK drawer of possible things to do
-
-    subjunctive node Options[ Option1 ] begin
-        node Option1 begin
-             // standard port lines
-        end
-        node Option2 begin
-             // standard port lines
-        end 
-    end
-
 * Language Implementation
     * Subjunctive node with node definitions as subjuncts
 
