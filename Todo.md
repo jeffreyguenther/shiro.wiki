@@ -12,6 +12,7 @@
             end
     * Subjuncts with nested subjuncts
     * Simple nested nodes
+    * `import` statements
 * Change the update mechanism to only update the parts of the parametric system that needs updating
 * Visual Programming Environment
 
