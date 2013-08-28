@@ -10,10 +10,15 @@
                 // standard port lines
                 end 
             end
+    * Subjuncts with nested subjuncts
+    * Simple nested nodes
 
+* Transactions
+    
+    Issue snippets of graph code which specify the changes to the graph. This should take advantage of the declarative nature of the code.
 * REPL
 
-    It would be cool if this can be in a UI component, so it can be used in future GUI applications
+    It would be cool if this can be in a UI component, so it can be used in future GUI applications. The REPL will also be used to support transactions. [https://github.com/bobbylight/RSyntaxTextArea](RSyntaxTextArea) might be a lightweight library to use.
 
 * Event system
 
