@@ -20,9 +20,9 @@
 * Transactions
     
     Issue snippets of graph code which specify the changes to the graph. This should take advantage of the declarative nature of the code.
-* REPL
+* REPL - commandline and UI component will use a common set of methods.
 
-    It would be cool if this can be in a UI component, so it can be used in future GUI applications. The REPL will also be used to support transactions. [https://github.com/bobbylight/RSyntaxTextArea](RSyntaxTextArea) might be a lightweight library to use. See http://fifesoft.com/rsyntaxtextarea/doc/CustomSyntaxHighlighting.html
+    It would be cool if this can be in a UI component, so it can be used in future GUI applications. The REPL will also be used to support transactions. [https://github.com/bobbylight/RSyntaxTextArea](RSyntaxTextArea) might be a lightweight library to use. See http://fifesoft.com/rsyntaxtextarea/doc/CustomSyntaxHighlighting.html. NetBeans is also an option, but is more involved. If we go with the NetBeans platform for the Shiro graphical editor, we'll need to go the NetBeans approach. For now, I think RSyntaxTextArea is a simpler solution. 
 
 * Event system
 
