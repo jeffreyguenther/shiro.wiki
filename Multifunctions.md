@@ -1,1 +1,4 @@
-# This is where I will describe all of the multifunctions available in Shiro.
+# Standard Library
+## Math
+## Geometry
+## Data
