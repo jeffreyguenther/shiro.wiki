@@ -6,7 +6,7 @@
 _description_
 
 **Inputs**
-* input1:Type - description
+* input1:Type (_default value_) - description
 * input1:Type - description
 
 **Outputs**
