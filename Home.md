@@ -1,5 +1,9 @@
 Shiro is a declarative, dataflow language designed to express alternatives in a parametric system.
 
+## Writing Shiro
+
+For a complete list of the multi-functions available, visit the [docs]().
+
 ## Implementing custom multi-functions
 1. Implement the multi-function by extending `SFuncBase` or by implementing `SFunc`
 2. Register you multi-function with the runtime.
