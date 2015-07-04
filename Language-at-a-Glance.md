@@ -1,4 +1,4 @@
-# The Language at a Glance
+# Language at a Glance
 
 Shiro is designed to allow you
 to easily start to express a solution. As your solution becomes more complicated,
