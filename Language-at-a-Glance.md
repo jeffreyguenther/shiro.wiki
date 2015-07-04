@@ -359,7 +359,7 @@ in the state statements.
 
 We define three states, one for each pool layout. We tell each state which graph
 to use (You could have many graphs defined in the file.) and set the active
-option `pool[&lt; name &gt;]`. When the state is evaluated,
+option `pool[< name >]`. When the state is evaluated,
 the paths `pool.active.length` and `pool.active.width` are
 resolved to the active option. Altogether, we have a program to
 compute the cost of a single pool layout and the three possible pool designs.
