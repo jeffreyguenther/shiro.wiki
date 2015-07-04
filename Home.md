@@ -2,6 +2,8 @@ Shiro is a declarative, dataflow language designed to express alternatives in a 
 
 ## Writing Shiro
 
+For an introduction to language, read [Language At A Glance](Language at a Glance)
+
 For a complete list of the multi-functions available, visit the [docs](Components).
 
 ## Implementing custom multi-functions
