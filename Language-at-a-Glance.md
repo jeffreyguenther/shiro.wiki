@@ -1,7 +1,6 @@
 # The Language at a Glance
 
-Before diving into the formal description of the language, I want to provide
-you with an example to give you a taste of Shiro. Shiro is designed to allow you
+Shiro is designed to allow you
 to easily start to express a solution. As your solution becomes more complicated,
 it provides you with tools to structure your work so it is easier to understand.
 
